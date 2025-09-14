@@ -6,6 +6,9 @@ part of 'dummy_data_provider.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(dummyDataRepository)
 const dummyDataRepositoryProvider = DummyDataRepositoryProvider._();
 
@@ -103,6 +106,3 @@ abstract class _$DummyData extends $AsyncNotifier<List<DummyDataModel>> {
     element.handleValue(ref, created);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package
