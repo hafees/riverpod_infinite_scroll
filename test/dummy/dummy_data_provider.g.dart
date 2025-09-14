@@ -6,37 +6,103 @@ part of 'dummy_data_provider.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$dummyDataRepositoryHash() =>
-    r'c717a6e34de7dd608685313846ef1645a61c3317';
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
-/// See also [dummyDataRepository].
 @ProviderFor(dummyDataRepository)
-final dummyDataRepositoryProvider =
-    AutoDisposeProvider<DummyDataRepository>.internal(
-  dummyDataRepository,
-  name: r'dummyDataRepositoryProvider',
-  debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
-      ? null
-      : _$dummyDataRepositoryHash,
-  dependencies: null,
-  allTransitiveDependencies: null,
-);
+const dummyDataRepositoryProvider = DummyDataRepositoryProvider._();
 
-typedef DummyDataRepositoryRef = AutoDisposeProviderRef<DummyDataRepository>;
+final class DummyDataRepositoryProvider
+    extends
+        $FunctionalProvider<
+          DummyDataRepository,
+          DummyDataRepository,
+          DummyDataRepository
+        >
+    with $Provider<DummyDataRepository> {
+  const DummyDataRepositoryProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'dummyDataRepositoryProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$dummyDataRepositoryHash();
+
+  @$internal
+  @override
+  $ProviderElement<DummyDataRepository> $createElement(
+    $ProviderPointer pointer,
+  ) => $ProviderElement(pointer);
+
+  @override
+  DummyDataRepository create(Ref ref) {
+    return dummyDataRepository(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(DummyDataRepository value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<DummyDataRepository>(value),
+    );
+  }
+}
+
+String _$dummyDataRepositoryHash() =>
+    r'ab77cb808dfc88cbe270e212e907c8e07832fbe5';
+
+@ProviderFor(DummyData)
+const dummyDataProvider = DummyDataProvider._();
+
+final class DummyDataProvider
+    extends $AsyncNotifierProvider<DummyData, List<DummyDataModel>> {
+  const DummyDataProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'dummyDataProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$dummyDataHash();
+
+  @$internal
+  @override
+  DummyData create() => DummyData();
+}
+
 String _$dummyDataHash() => r'6c024aceb8869a4695abc200797024033d104635';
 
-/// See also [DummyData].
-@ProviderFor(DummyData)
-final dummyDataProvider =
-    AutoDisposeAsyncNotifierProvider<DummyData, List<DummyDataModel>>.internal(
-  DummyData.new,
-  name: r'dummyDataProvider',
-  debugGetCreateSourceHash:
-      const bool.fromEnvironment('dart.vm.product') ? null : _$dummyDataHash,
-  dependencies: null,
-  allTransitiveDependencies: null,
-);
-
-typedef _$DummyData = AutoDisposeAsyncNotifier<List<DummyDataModel>>;
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member
+abstract class _$DummyData extends $AsyncNotifier<List<DummyDataModel>> {
+  FutureOr<List<DummyDataModel>> build();
+  @$mustCallSuper
+  @override
+  void runBuild() {
+    final created = build();
+    final ref =
+        this.ref
+            as $Ref<AsyncValue<List<DummyDataModel>>, List<DummyDataModel>>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<
+                AsyncValue<List<DummyDataModel>>,
+                List<DummyDataModel>
+              >,
+              AsyncValue<List<DummyDataModel>>,
+              Object?,
+              Object?
+            >;
+    element.handleValue(ref, created);
+  }
+}
